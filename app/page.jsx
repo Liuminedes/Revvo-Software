@@ -58,7 +58,7 @@ export default function Home() {
               <h2 className={H2}>{DEMO.title}</h2>
               <p className={`${BODY} mt-5 text-muted`}>{DEMO.body}</p>
             </Reveal>
-            <Reveal className="mt-12"><Demo /></Reveal>
+            <Reveal className="mt-12"><Demo /><p className="mt-3 text-center text-[13px] text-muted">{DEMO.note}</p></Reveal>
           </div>
         </section>
 

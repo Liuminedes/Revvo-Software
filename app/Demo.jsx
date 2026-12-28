@@ -103,8 +103,13 @@ export default function Demo() {
   const leadsVista = filtro === "TODOS" ? leads : leads.filter((l) => l.estado === filtro);
 
   return (
-    <div className="relative overflow-hidden rounded-[20px] md:rounded-[24px] border border-line bg-[var(--app-bg)] text-[var(--app-ink)] shadow-[var(--shadow)]">
-      <div className="flex min-h-[560px] flex-col md:flex-row">
+    <div className="relative overflow-hidden rounded-[20px] md:rounded-[24px] border border-line bg-frame shadow-[var(--shadow)]">
+      {/* Marco de ventana, igual al de la demo de Orbix */}
+      <div className="flex h-9 items-center gap-1.5 px-4">
+        <span className="size-2.5 rounded-full bg-fg/15" /><span className="size-2.5 rounded-full bg-fg/15" /><span className="size-2.5 rounded-full bg-fg/15" />
+        <span className="ml-auto rounded-full bg-[#F59E0B]/15 px-2.5 py-0.5 text-[11px] font-semibold text-[#B45309] dark:text-[#FBBF24]">{DEMO.badge}</span>
+      </div>
+      <div className="flex h-[640px] flex-col bg-[var(--app-bg)] text-[var(--app-ink)] md:h-[620px] md:flex-row">
         {/* Menú lateral (arriba en celular), con los módulos del panel real */}
         <aside className="shrink-0 border-b border-[var(--app-line)] bg-[var(--app-paper)] md:w-[210px] md:border-b-0 md:border-r">
           <div className="hidden h-14 items-center gap-2 border-b border-[var(--app-line)] px-4 md:flex">
@@ -131,10 +136,7 @@ export default function Demo() {
           </div>
         </aside>
 
-        <div className="min-w-0 flex-1 p-4 md:p-6">
-          <div className="mb-3 flex justify-end">
-            <span className="rounded-full bg-[var(--app-muted)] px-2.5 py-1 text-[11px] font-medium uppercase tracking-[0.08em] text-[var(--app-greige)]">{DEMO.badge}</span>
-          </div>
+        <div className="min-h-0 min-w-0 flex-1 overflow-y-auto p-4 md:p-6">
 
           {view === "dashboard" && (
             <>
@@ -337,9 +339,8 @@ export default function Demo() {
         </div>
       </div>
 
-      <p className="border-t border-[var(--app-line)] px-4 py-2.5 text-[12px] text-[var(--app-greige)]">{DEMO.note}</p>
       {toast && (
-        <div role="status" className="pointer-events-none absolute left-1/2 top-3 z-10 max-w-[92%] -translate-x-1/2 rounded-full bg-[var(--app-ink)] px-4 py-2 text-center text-[13px] text-[var(--app-paper)] shadow-lg">
+        <div role="status" className="pointer-events-none absolute left-1/2 top-12 z-10 max-w-[92%] -translate-x-1/2 rounded-full bg-[var(--app-ink)] px-4 py-2 text-center text-[13px] text-[var(--app-paper)] shadow-lg">
           {toast}
         </div>
       )}
