@@ -44,7 +44,7 @@ export function SiteFooter() {
       <div className={`${WRAP} flex flex-col gap-8 md:flex-row md:items-start md:justify-between`}>
         <div>
           <p className="flex items-center gap-2.5">
-            <RevvoLogo size={24} /> <span className="text-[14px] text-muted">{FOOTER.by}</span>
+            <RevvoLogo size={15} /> <span className="text-[14px] text-muted">{FOOTER.by}</span>
           </p>
           <p className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-[15px] text-muted">
             <a href="https://orbix.vyntraorbit.com" target="_blank" rel="noopener noreferrer" className="hover:text-fg">Orbix</a>

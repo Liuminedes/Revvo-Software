@@ -39,7 +39,7 @@ export const PAIN = {
 export const DEMO = {
   eyebrow: "Pruébalo aquí mismo",
   title: "Así funciona Revvo.",
-  body: "Marca un vehículo como vendido en el inventario y desaparece del catálogo. Toca «Me interesa» y el cliente llega a Interesados.",
+  body: "Es el mismo panel que usa tu equipo. Toca «Me interesa» en el catálogo y el cliente llega a Leads; avanza el lead y el vehículo cambia de estado solo.",
   badge: "Datos de prueba",
   note: "Vehículos, precios y clientes ficticios, solo para mostrar cómo funciona.",
 };

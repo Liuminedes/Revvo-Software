@@ -11,23 +11,13 @@ export function MotionRoot({ children }) {
   return <MotionConfig reducedMotion="user">{children}</MotionConfig>;
 }
 
-/* Marca de Revvo (marca-revvo/svg): velocímetro con el satélite de la familia Orbix. El borde del satélite usa el fondo actual. */
-export function RevvoMark({ size = 26 }) {
+/* Logo de Revvo (marca-revvo): REVVO en Michroma, la segunda V montada sobre la primera y punto cian. */
+export function RevvoLogo({ size = 19 }) {
   return (
-    <svg viewBox="0 0 120 120" width={size} height={size} aria-hidden="true">
-      <path d="M33.1 86.9 A38 38 0 1 1 86.9 86.9" fill="none" stroke="#F97316" strokeWidth="9" strokeLinecap="round" />
-      <line x1="60" y1="60" x2="79" y2="41" stroke="#FDBA74" strokeWidth="8" strokeLinecap="round" />
-      <circle cx="60" cy="60" r="10" fill="#FDBA74" />
-      <circle cx="86.9" cy="86.9" r="9" fill="#00D4FF" stroke="var(--bg)" strokeWidth="4" />
-    </svg>
-  );
-}
-
-export function RevvoLogo({ size = 28 }) {
-  return (
-    <span className="flex items-center gap-2" aria-label="Revvo">
-      <RevvoMark size={size} />
-      <span className="text-[21px] font-semibold leading-none tracking-[-0.015em]" aria-hidden="true">revvo</span>
+    <span className="font-[family-name:var(--font-michroma)] leading-none tracking-[0.08em] whitespace-nowrap" style={{ fontSize: size }} aria-label="Revvo">
+      <span aria-hidden="true">
+        RE<span className="text-[#FDBA74]">V</span><span className="text-[#F97316] ml-[-0.42em]">V</span>O<span className="text-[#00D4FF]">.</span>
+      </span>
     </span>
   );
 }

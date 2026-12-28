@@ -1,9 +1,10 @@
-import { Inter } from "next/font/google";
+import { Inter, Michroma } from "next/font/google";
 import "./globals.css";
 import { META } from "./content";
 import { SITE_URL } from "./config";
 
 const inter = Inter({ subsets: ["latin"], display: "swap", variable: "--font-inter" });
+const michroma = Michroma({ weight: "400", subsets: ["latin"], display: "swap", variable: "--font-michroma" });
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
@@ -33,7 +34,7 @@ const themeScript = `try{if(localStorage.getItem("revvo-theme")==="dark")documen
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="es-CO" className={inter.variable} suppressHydrationWarning>
+    <html lang="es-CO" className={`${inter.variable} ${michroma.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(APP_LD) }} />
