@@ -14,7 +14,7 @@
   --nav: rgba(255, 255, 255, 0.72);
   --frame: #ecebf1;
   --shadow: 0 30px 80px -30px rgba(29, 29, 31, 0.28);
-  --glow: rgba(108, 99, 255, 0.14);
+  --glow: rgba(249, 115, 22, 0.13);
   /* UI de la demo (misma base visual del CRM) */
   --app-bg: #f5f5f7;
   --app-paper: #ffffff;
@@ -45,7 +45,7 @@
   --nav: rgba(7, 7, 12, 0.7);
   --frame: #15141c;
   --shadow: 0 40px 120px -40px rgba(0, 0, 0, 0.9);
-  --glow: rgba(108, 99, 255, 0.26);
+  --glow: rgba(249, 115, 22, 0.2);
   --app-bg: #09090b;
   --app-paper: #18181b;
   --app-ink: #f4f4f5;

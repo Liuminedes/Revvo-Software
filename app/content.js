@@ -25,6 +25,41 @@ export const HERO = {
   secondary: "Pruébalo aquí",
 };
 
+// Ficha de ejemplo del hero (datos de prueba, los mismos de la demo)
+export const HERO_CARD = {
+  tag: "Ejemplo · Datos de prueba",
+  title: "Mazda CX-30 Touring",
+  meta: "2022 · 28.500 km · Automática",
+  price: "$98.900.000",
+  chips: ["Disponible", "Link propio para compartir", "Destacado"],
+  lead: { who: "Camila Rojas", what: "quiere el Mazda CX-30", when: "Nuevo lead · ahora" },
+};
+
+export const STEPS = {
+  eyebrow: "Cómo funciona",
+  title: "De la foto en el celular a la venta, en cuatro pasos.",
+  items: [
+    { title: "Publicas tus vehículos", body: "Fotos, año, kilometraje y precio, una sola vez. Quedan en tu catálogo web con filtros." },
+    { title: "Compartes el link", body: "El del catálogo completo o el de un carro, por WhatsApp, estados y redes." },
+    { title: "El cliente toca «Me interesa»", body: "Llega a tu CRM con el vehículo que le gustó, su teléfono y quién lo va a atender." },
+    { title: "Lo sigues hasta la venta", body: "Avanzas el lead y el vehículo cambia solo: en negociación, reservado y vendido." },
+  ],
+};
+
+export const COMPARE = {
+  eyebrow: "Chat y galería o Revvo",
+  title: "El mismo inventario, sin mandar fotos una por una.",
+  head: ["", "Hoy por WhatsApp", "Con Revvo"],
+  rows: [
+    ["Mostrar un vehículo", "Buscar fotos en la galería y enviarlas", "Un link con la ficha completa"],
+    ["Precios", "Cada asesor con su lista", "Un solo precio en el catálogo"],
+    ["Vehículo vendido", "Siguen preguntando por él", "Sale del catálogo al marcarlo"],
+    ["Quién atiende", "No queda registro", "Cada lead con su asesor asignado"],
+    ["Seguimiento", "Se pierde en el chat", "Estados del lead y del vehículo juntos"],
+    ["Confianza", "Fotos sueltas de entregas", "Reseñas y entregas en el catálogo"],
+  ],
+};
+
 export const PAIN = {
   eyebrow: "Si vendes vehículos, esto te suena",
   title: "El inventario vive en el celular y los clientes se pierden en el chat.",
